@@ -7,6 +7,7 @@ import ResetPasswordPage from './pages/ResetPasswordPage';
 import DashboardPage from './pages/DashboardPage';
 import UserManagementPage from './pages/UserManagementPage';
 import CertificatesPage from './pages/CertificatesPage';
+import VerifyCredentialPage from './pages/VerifyCredentialPage';
 
 function AppRoutes() {
   const { user } = useAuth();
@@ -36,6 +37,8 @@ function AppRoutes() {
         path="/certificates"
         element={<ProtectedRoute><CertificatesPage /></ProtectedRoute>}
       />
+      <Route path="/verify/:credentialId" element={<VerifyCredentialPage />} />
+      <Route path="/verify/*" element={<VerifyCredentialPage />} />
       <Route path="/" element={<Navigate to={user ? '/dashboard' : '/login'} replace />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
