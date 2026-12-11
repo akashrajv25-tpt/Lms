@@ -28,6 +28,9 @@ export default function Layout({ children }) {
                     User Management
                   </Link>
                 )}
+                <Link to="/certificates" className="text-slate-600 hover:text-slate-800 font-medium">
+                  Certificates
+                </Link>
               </nav>
             </div>
             <div className="flex items-center gap-4">

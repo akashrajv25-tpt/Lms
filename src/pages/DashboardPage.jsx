@@ -31,6 +31,13 @@ export default function DashboardPage() {
               <p className="text-sm text-slate-600 mt-1">Create and manage users</p>
             </Link>
           )}
+          <Link
+            to="/certificates"
+            className="block bg-white rounded-xl border border-slate-200 p-6 hover:border-blue-300 hover:shadow-md transition"
+          >
+            <h3 className="font-medium text-slate-800">Certificates</h3>
+            <p className="text-sm text-slate-600 mt-1">View and download earned certificates</p>
+          </Link>
         </div>
       </div>
     </Layout>
