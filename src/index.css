@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Custom LMS theme variables */
+:root {
+  --lms-primary: #1e3a5f;
+  --lms-primary-dark: #152a45;
+  --lms-accent: #3b82f6;
+  --lms-success: #22c55e;
+  --lms-danger: #ef4444;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+}
